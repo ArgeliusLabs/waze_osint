@@ -2,3 +2,8 @@
 # Install with: pip install -r requirements.txt
 
 requests>=2.28.0
+
+# Automatic reCAPTCHA-token path (recommended) additionally needs, outside pip:
+#   - Google Chrome or Chromium   (override path with WAZE_CHROME_PATH)
+#   - Node.js >= 21               (override binary with WAZE_NODE_BIN)
+# Without them, supply tokens via --token-file / --token-cmd (see README).
